@@ -101,7 +101,7 @@ header.open .menu i:after{top:0;transform:rotate(-45deg)}
 .peng .wr{transform-box:view-box;transform-origin:188px 132px}
 @keyframes blink{0%,95%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.htext{padding-bottom:0}.scene{max-width:420px;margin-top:6px}.hero .lead{max-width:none}}
-@media(max-width:560px){.cta .btn{flex:1 1 100%}.facts li{padding:0 12px}.facts b{font-size:21px}.word{width:112px;height:62px}.word .f,.word .b{font-size:18px;padding:0 10px}.word small{font-size:11px}}
+@media(max-width:560px){.cta .btn{flex:1 1 100%}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.facts li{padding:0 10px;font-size:13.5px}.facts b{font-size:21px}.word{width:112px;height:62px}.word .f,.word .b{font-size:18px;padding:0 10px}.word small{font-size:11px}}
 
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
