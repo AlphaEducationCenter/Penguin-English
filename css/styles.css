@@ -6,7 +6,7 @@
 --r1:6px;--r2:10px;--r3:20px;
 --ease:cubic-bezier(.2,.75,.25,1)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
 body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Baloo 2",Lexend,system-ui,sans-serif;font-weight:800;line-height:1.04;margin:0 0 .4em;letter-spacing:-.01em;text-wrap:balance}
 h1{font-size:clamp(42px,6vw,78px)}
@@ -43,8 +43,8 @@ header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1.5px soli
 .logo img{width:44px;height:44px;border-radius:50%}
 .logo b{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:23px;line-height:1;letter-spacing:.02em}
 nav.main{display:flex;gap:2px;margin-left:auto}
-nav.main a{position:relative;text-decoration:none;font-weight:500;font-size:15.5px;padding:10px 12px}
-nav.main a:after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2.5px;border-radius:2px;background:var(--sun2);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav.main a{position:relative;text-decoration:none;font-weight:500;font-size:15.5px;padding:10px 11px;white-space:nowrap}
+nav.main a:after{content:"";position:absolute;left:11px;right:11px;bottom:5px;height:2.5px;border-radius:2px;background:var(--sun2);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 nav.main a:hover:after{transform:scaleX(1)}
 .hcta{display:flex;gap:10px}
 .menu{display:none;width:46px;height:46px;border-radius:var(--r2);border:2px solid var(--navy);background:#fff;align-items:center;justify-content:center;padding:0}
